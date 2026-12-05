@@ -112,7 +112,7 @@
 Summary:	MPEG, MPEG2, DVD and DivX player
 Name:		vlc
 Version:	3.0.24
-Release:	4
+Release:	5
 #gw the shared libraries are LGPL
 License:	GPLv2+ and LGPLv2+
 Group:		Video
@@ -336,7 +336,7 @@ BuildRequires:	pkgconfig(x265)
 BuildRequires:	pkgconfig(libxml-2.0)
 %endif
 %if %{with live}
-BuildRequires:	live-devel > 2011.12.23
+BuildRequires:	live-devel >= 2026.12.04
 %endif
 %if %{with xvideo}
 BuildRequires:	pkgconfig(xv)
