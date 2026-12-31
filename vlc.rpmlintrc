@@ -1,3 +1,4 @@
+setBadness("unused-rpmlintrc-filter", 0)
 # Binary-package rpmlint noise; SRPM check skipped via --skip-spec-check
 addFilter("incorrect-fsf-address")
 addFilter("no-dependency-on")
